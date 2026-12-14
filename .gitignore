@@ -1,0 +1,7 @@
+.Rproj.user
+.Rhistory
+.RData
+.DS_Store
+rsconnect/
+# the raw dataset is downloaded automatically by R/01_data_prep.R
+data/hotels.csv
