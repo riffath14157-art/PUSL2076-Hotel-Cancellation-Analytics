@@ -1,0 +1,9 @@
+driver,group,cancel_rate,n
+Cancellation history,Has prior cancellation,0.9168081494057725,6479
+Cancellation history,No prior cancellation,0.33938614388361577,112730
+Guest type,New guest,0.3780607162963926,115455
+Guest type,Repeat guest,0.14651038891848694,3754
+Special requests,0,0.4776923076923077,70200
+Special requests,1,0.22047433927010818,33183
+Special requests,2,0.22127856701667695,12952
+Special requests,3+,0.16805845511482254,2874
